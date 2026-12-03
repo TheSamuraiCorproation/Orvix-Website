@@ -382,7 +382,7 @@ PAGES: dict[str, dict] = {
         "company",
         "AI R&D Center | Orvix",
         "The SamurAI is the AI Research & Development division of Orvix: our AI lab "
-        "and proving ground for enterprise AI systems that are tested, trusted and ready for the enterprise.",
+        "and proving ground for enterprise AI that is tested, trusted and ready.",
     ),
     "company/partners/index.html": _p(
         "company",
