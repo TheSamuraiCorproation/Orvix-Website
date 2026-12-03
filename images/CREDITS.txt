@@ -318,8 +318,6 @@ PARTNER LOGOS - assets/img/partners/
                         white to Orvix navy #03072C, so it shows on a white
                         page; shapes untouched, the "FIND ORIGIN" tagline
                         lockup not used. Confirm with identifAI.
-    thesamurai.svg      thesamurai.com/logo-white.svg, identical to the file
-                        supplied by Orvix; shown on the navy R&D band
     All are the partners' trademarks, shown on Company > Partners (both
     languages). Use is subject to each partner's brand guidelines; see
     BUILD_NOTES.txt item 2 on written permission.

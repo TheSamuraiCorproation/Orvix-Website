@@ -378,6 +378,12 @@ PAGES: dict[str, dict] = {
         "Roundtables, executive briefings and recordings from Orvix across the GCC "
         "and wider MENA, for the people who have to answer for what a system does.",
     ),
+    "company/ai-rd-center/index.html": _p(
+        "company",
+        "AI R&D Center | Orvix",
+        "The SamurAI is the AI Research & Development division of Orvix: our AI lab "
+        "and proving ground for enterprise AI systems that are tested, trusted and ready for the enterprise.",
+    ),
     "company/partners/index.html": _p(
         "company",
         "Technology Partners and Vendor Gates | Orvix",
