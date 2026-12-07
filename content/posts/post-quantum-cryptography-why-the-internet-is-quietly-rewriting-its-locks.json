@@ -1,0 +1,24 @@
+{
+  "slug": "post-quantum-cryptography-why-the-internet-is-quietly-rewriting-its-locks",
+  "status": "published",
+  "published": "2026-12-07",
+  "updated": "2026-12-07T14:04:34.468Z",
+  "author": "Orvix",
+  "title": {
+    "en": "Post-Quantum Cryptography: Why the Internet Is Quietly Rewriting Its Locks",
+    "ar": ""
+  },
+  "summary": {
+    "en": "Quantum computers running Shor's algorithm could break RSA and elliptic-curve encryption, and attackers are already recording data to decrypt later. NIST's new post-quantum standards, deployed alongside classical crypto, are the fix, so start inventorying your cryptography now.",
+    "ar": ""
+  },
+  "body": {
+    "en": "## The threat: Shor's algorithm\n\nHTTPS, VPNs and software updates all lean on RSA and elliptic-curve cryptography. Those schemes rely on math problems, like factoring huge numbers, that stump classical computers.\n\nIn 1994, Peter Shor showed a big enough quantum computer could solve them fast. When that machine arrives, today's public-key crypto falls. Symmetric ciphers like AES-256 hold up far better.\n\n## \"Harvest now, decrypt later\"\n\nHere's the catch: attackers don't have to wait. They can record encrypted traffic today and crack it later. Anything that must stay secret for a decade or more, from medical records to trade secrets, is exposed from the moment it's captured.\n\nThat's why key exchange is being upgraded first.\n\n## What is post-quantum cryptography?\n\nPost-quantum cryptography (PQC) means new algorithms that run on ordinary computers but resist quantum attacks. It's not quantum key distribution, which needs special hardware.\n\nMost of it is built on lattice problems, hash functions, or error-correcting codes.\n\n## The new standards\n\nNIST finalized its first PQC standards in August 2024: ML-KEM for key exchange, ML-DSA for digital signatures, and SLH-DSA as a backup signature scheme.\n\nNIST later picked HQC, a code-based scheme, as a backup for key exchange, so everything doesn't ride on one family of math.\n\n## The catch: bigger keys\n\nPQC isn't free. An X25519 key share is 32 bytes, while an ML-KEM-768 public key is about 1,184 bytes. Signatures grow from tens of bytes to a few kilobytes. Web traffic copes fine, but IoT devices and certificate-heavy systems need real engineering.\n\n## Hybrid is the safe bet\n\nMost deployments pair a classical algorithm with a post-quantum one, so an attacker has to break both. Major browsers and large CDNs already do this in TLS, which means a growing share of your traffic is quantum-resistant today.\n\n## What to do now\n\n1. **Inventory** where you use RSA, ECDSA and Diffie-Hellman.\n2. **Prioritize** data that must stay secret for 10+ years.\n3. **Stay crypto-agile** so algorithms can be swapped without a rewrite.\n4. **Pilot hybrid TLS** on public-facing services.\n\n## Bottom line\n\nNobody knows exactly when a quantum computer will break RSA. But migrations take years, and recorded data can't be un-recorded. Start the inventory now.\n\n**Ready to begin your post-quantum transition?** Our team helps organizations assets their cryptographic exposure, prioritize critical assets, and develop a clear migration roadmap. [Contact us](https://orvixnet.com/company/contact/) and we'll help you take the first step.",
+    "ar": ""
+  },
+  "cover": "",
+  "cover_alt": {
+    "en": "",
+    "ar": ""
+  }
+}
