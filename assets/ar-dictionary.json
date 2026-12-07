@@ -2556,5 +2556,15 @@
   "Hoxhunt automates adaptive phishing training, security awareness training and email incident response, so human cyber risk can be measured and reduced across the workforce.": "تؤتمت Hoxhunt التدريب التكيّفي على التصيّد والتوعية الأمنية والاستجابة لحوادث البريد الإلكتروني، بحيث يمكن قياس المخاطر السيبرانية البشرية وخفضها على مستوى القوى العاملة.",
   "Deepfake detection": "كشف التزييف العميق",
   "Telling a real face from a fake": "التمييز بين الوجه الحقيقي والمزيّف",
-  "identifAI detects AI-generated images, video and synthetic voice in real time, for teams that have to tell a real face or voice from a fake one.": "تكشف identifAI الصور والفيديو والأصوات المولَّدة بالذكاء الاصطناعي في الوقت الفعلي، للفرق التي يتعيّن عليها التمييز بين وجه أو صوت حقيقي وآخر مزيّف."
+  "identifAI detects AI-generated images, video and synthetic voice in real time, for teams that have to tell a real face or voice from a fake one.": "تكشف identifAI الصور والفيديو والأصوات المولَّدة بالذكاء الاصطناعي في الوقت الفعلي، للفرق التي يتعيّن عليها التمييز بين وجه أو صوت حقيقي وآخر مزيّف.",
+  "Orvix's U.S.-based AI Research & Development Center": "مركز أورفكس للبحث والتطوير في الذكاء الاصطناعي، ومقرّه الولايات المتحدة",
+  "The SamurAI is Orvix's in-house AI Research & Development Center. Based in the United States, our specialists bring together expertise in AI engineering, cybersecurity and enterprise systems to develop AI solutions and tools and support Orvix's work across the GCC and wider Middle East.": "تُعدّ The SamurAI مركز أورفكس الداخلي للبحث والتطوير في الذكاء الاصطناعي. ومن مقرّه في الولايات المتحدة، يجمع متخصصونا خبراتهم في هندسة الذكاء الاصطناعي والأمن السيبراني والأنظمة المؤسسية لتطوير حلول وأدوات قائمة على الذكاء الاصطناعي، ودعم أعمال أورفكس في دول مجلس التعاون الخليجي والشرق الأوسط الأوسع.",
+  "How we work": "طريقة عملنا",
+  "Customer requirements first": "متطلبات العملاء أولًا",
+  "Our regional teams bring customer requirements into development from the start. That means designing around:": "تُدخل فرقنا الإقليمية متطلبات العملاء في التطوير منذ البداية. ويعني ذلك التصميم انطلاقًا من:",
+  "Our engineers then build and test solutions against those requirements before deployment.": "ثم يبني مهندسونا الحلول ويختبرونها وفق تلك المتطلبات قبل نشرها.",
+  "The systems customers already use": "الأنظمة التي يستخدمها العملاء بالفعل",
+  "How they handle sensitive data": "طريقة تعاملهم مع البيانات الحساسة",
+  "Where people need to review or approve an AI decision": "المواضع التي يلزم فيها أن يراجع شخصٌ قرار الذكاء الاصطناعي أو يعتمده",
+  "The SamurAI is Orvix's U.S.-based AI Research & Development Center, building and testing AI solutions around customer requirements before deployment.": "مركز أورفكس للبحث والتطوير في الذكاء الاصطناعي في الولايات المتحدة: تبني The SamurAI حلول الذكاء الاصطناعي وتختبرها وفق متطلبات العملاء قبل نشرها."
 }
