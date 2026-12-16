@@ -310,8 +310,6 @@ PARTNER LOGOS - assets/img/partners/
     expel.png           expel.com theme asset expel-logo-dark_nw.png
     xona.png            supplied by Orvix (Nov 2026); transparent margin trimmed
     gravitee.png        supplied by Orvix (Nov 2026); trimmed, resized to 900 px
-    hoxhunt.png         dark version supplied by Orvix (Nov 2026); trimmed,
-                        resized to 900 px
     identifai-dark.png  made from the white logo supplied by Orvix (Nov 2026),
                         the only version available (identifai.net also
                         publishes white only). The colour alone was changed,
